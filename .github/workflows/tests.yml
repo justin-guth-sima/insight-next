@@ -1,8 +1,8 @@
 name: Tests
 
-# The test jobs run on every pull request and on every push to main.
+# The test jobs run on a push to main only: the repository lives on a personal account, whose
+# Actions minutes a run on every branch and pull request would spend.
 on:
-  pull_request:
   push:
     branches: [main]
 
